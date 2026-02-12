@@ -1,0 +1,17 @@
+package com.airtel.base;
+
+import io.cucumber.java.After;
+import io.cucumber.java.Before;
+
+public class Hooks {
+
+    @Before
+    public void setUp() {
+        DriverFactory.initDriver("chrome");
+    }
+
+    @After
+    public void tearDown() {
+        DriverFactory.quitDriver();
+    }
+}
