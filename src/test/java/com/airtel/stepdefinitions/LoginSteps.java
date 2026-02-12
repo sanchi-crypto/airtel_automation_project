@@ -25,5 +25,6 @@ public class LoginSteps extends BaseTest {
     @Then("OTP screen should be shown")
     public void otp_screen() {
         // Validate OTP screen text / heading
+    	System.out.println("Hello");
     }
 }
